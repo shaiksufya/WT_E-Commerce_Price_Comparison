@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Price Comparison</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>🛒 Price Compare</h1>
+    <input type="text" id="searchBar" placeholder="Search for products...">
+  </header>
+
+  <!-- Filters -->
+  <section id="filters">
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option value="electronics">Electronics</option>
+      <option value="cosmetics">Cosmetics</option>
+      <option value="clothing">Clothing</option>
+    </select>
+
+    <select id="priceFilter">
+      <option value="all">All Prices</option>
+      <option value="low">Below ₹30,000</option>
+      <option value="mid">₹30,000 - ₹70,000</option>
+      <option value="high">Above ₹70,000</option>
+    </select>
+  </section>
+
+  <!-- Product Listing -->
+  <main id="productList"></main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Price Compare | Flipkart | Amazon | Ajio | Myntra | Nykaa</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
